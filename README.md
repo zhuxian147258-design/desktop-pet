@@ -7,11 +7,13 @@
 ## 目录结构
 
 ```
+├── .git/
 ├── .gitignore
 ├── animation.py
 ├── main.py
 ├── pet_window.py
 ├── PixelGirl.spec
+├── README.md
 ```
 
 ## 运行
